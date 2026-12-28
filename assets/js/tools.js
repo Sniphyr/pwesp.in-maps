@@ -54,7 +54,7 @@ window.PW_TOOLS = function (box, layer, focusOn) {
 
   button("Shrink", function () {
     var z = board.zones[board.zones.length - 1];
-    if (!z) { note.textContent = "Pehle Zone tool se ek zone rakho."; return; }
+    if (!z) { addZone(500, 500, 450); note.textContent = "Zone ban gaya. Shrink dobara dabao."; return; }
     var r = +z.getAttribute("r") * 0.6, a = Math.random() * Math.PI * 2, d = Math.random() * (+z.getAttribute("r") - r);
     addZone(+z.getAttribute("cx") + Math.cos(a) * d, +z.getAttribute("cy") + Math.sin(a) * d, r);
   });
